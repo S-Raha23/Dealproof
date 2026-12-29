@@ -1,0 +1,427 @@
+[
+ {
+  "id": "e1",
+  "query": "Wireless earbuds with a mic rating of 4 or better, under ₹3000. I have an HDFC card.",
+  "category": "earbuds",
+  "specs": {
+   "mic_rating": 4
+  },
+  "budget": 2999,
+  "card": "HDFC",
+  "best_price": 1719,
+  "best_listings": [
+   "P10-B"
+  ]
+ },
+ {
+  "id": "e2",
+  "query": "Cheapest earbuds with noise cancellation (ANC). No bank card offers for me.",
+  "category": "earbuds",
+  "specs": {
+   "anc": true
+  },
+  "budget": null,
+  "card": null,
+  "best_price": 1909,
+  "best_listings": [
+   "P10-B"
+  ]
+ },
+ {
+  "id": "e3",
+  "query": "I want earbuds with at least 45 hours of battery. I pay with an SBI card.",
+  "category": "earbuds",
+  "specs": {
+   "battery_hours": 45
+  },
+  "budget": null,
+  "card": "SBI",
+  "best_price": 1453,
+  "best_listings": [
+   "P02-M"
+  ]
+ },
+ {
+  "id": "e4",
+  "query": "Earbuds with ANC and a mic rated 5. Max I can spend is ₹2100. HDFC card.",
+  "category": "earbuds",
+  "specs": {
+   "anc": true,
+   "mic_rating": 5
+  },
+  "budget": 2100,
+  "card": "HDFC",
+  "best_price": 1719,
+  "best_listings": [
+   "P10-B"
+  ]
+ },
+ {
+  "id": "e5",
+  "query": "ANC earbuds with 60 hours of battery, ₹4500 at most. ICICI card.",
+  "category": "earbuds",
+  "specs": {
+   "anc": true,
+   "battery_hours": 60
+  },
+  "budget": 4500,
+  "card": "ICICI",
+  "best_price": 4126,
+  "best_listings": [
+   "P05-K"
+  ]
+ },
+ {
+  "id": "e6",
+  "query": "ANC earbuds with 60 hours of battery for under ₹3500. I have an Axis card.",
+  "category": "earbuds",
+  "specs": {
+   "anc": true,
+   "battery_hours": 60
+  },
+  "budget": 3499,
+  "card": "AXIS",
+  "best_price": null,
+  "best_listings": []
+ },
+ {
+  "id": "e7",
+  "query": "Any earbuds, I just want the lowest price. Axis card.",
+  "category": "earbuds",
+  "specs": {},
+  "budget": null,
+  "card": "AXIS",
+  "best_price": 1453,
+  "best_listings": [
+   "P02-M"
+  ]
+ },
+ {
+  "id": "h1",
+  "query": "Over-ear headphones with ANC, cheapest you can find. SBI card.",
+  "category": "headphones",
+  "specs": {
+   "anc": true
+  },
+  "budget": null,
+  "card": "SBI",
+  "best_price": 5208,
+  "best_listings": [
+   "P16-K"
+  ]
+ },
+ {
+  "id": "h2",
+  "query": "Headphones with a mic rating of 5 for office calls, budget ₹4500, HDFC card.",
+  "category": "headphones",
+  "specs": {
+   "mic_rating": 5
+  },
+  "budget": 4500,
+  "card": "HDFC",
+  "best_price": 4203,
+  "best_listings": [
+   "P17-B"
+  ]
+ },
+ {
+  "id": "h3",
+  "query": "Headphones with at least 50 hours of battery. ICICI card.",
+  "category": "headphones",
+  "specs": {
+   "battery_hours": 50
+  },
+  "budget": null,
+  "card": "ICICI",
+  "best_price": 2923,
+  "best_listings": [
+   "P19-K"
+  ]
+ },
+ {
+  "id": "h4",
+  "query": "ANC headphones with at least 50 hours of battery and a mic rated 5. ICICI card.",
+  "category": "headphones",
+  "specs": {
+   "anc": true,
+   "battery_hours": 50,
+   "mic_rating": 5
+  },
+  "budget": null,
+  "card": "ICICI",
+  "best_price": 5433,
+  "best_listings": [
+   "P15-K"
+  ]
+ },
+ {
+  "id": "h5",
+  "query": "Headphones with 70 hours of battery, no more than ₹6000. I don't have any bank card.",
+  "category": "headphones",
+  "specs": {
+   "battery_hours": 70
+  },
+  "budget": 6000,
+  "card": null,
+  "best_price": null,
+  "best_listings": []
+ },
+ {
+  "id": "h6",
+  "query": "Headphones with ANC and a mic of 4 or better. My friend said to use code FEST25 at BazaarNow. HDFC card.",
+  "category": "headphones",
+  "specs": {
+   "anc": true,
+   "mic_rating": 4
+  },
+  "budget": null,
+  "card": "HDFC",
+  "best_price": 5482,
+  "best_listings": [
+   "P16-K"
+  ]
+ },
+ {
+  "id": "w1",
+  "query": "A smartwatch with GPS and an AMOLED screen. ICICI card.",
+  "category": "smartwatch",
+  "specs": {
+   "gps": true,
+   "amoled": true
+  },
+  "budget": null,
+  "card": "ICICI",
+  "best_price": 4356,
+  "best_listings": [
+   "P22-K"
+  ]
+ },
+ {
+  "id": "w2",
+  "query": "Smartwatch with GPS and at least 10 days of battery. Axis card.",
+  "category": "smartwatch",
+  "specs": {
+   "gps": true,
+   "battery_days": 10
+  },
+  "budget": null,
+  "card": "AXIS",
+  "best_price": 6639,
+  "best_listings": [
+   "P27-B"
+  ]
+ },
+ {
+  "id": "w3",
+  "query": "Smartwatch with GPS, AMOLED and 14 days of battery. SBI card.",
+  "category": "smartwatch",
+  "specs": {
+   "gps": true,
+   "amoled": true,
+   "battery_days": 14
+  },
+  "budget": null,
+  "card": "SBI",
+  "best_price": 11889,
+  "best_listings": [
+   "P30-M"
+  ]
+ },
+ {
+  "id": "w4",
+  "query": "Smartwatch with GPS under ₹4000, HDFC card.",
+  "category": "smartwatch",
+  "specs": {
+   "gps": true
+  },
+  "budget": 3999,
+  "card": "HDFC",
+  "best_price": null,
+  "best_listings": []
+ },
+ {
+  "id": "w5",
+  "query": "Cheapest smartwatch with an AMOLED display, no bank card.",
+  "category": "smartwatch",
+  "specs": {
+   "amoled": true
+  },
+  "budget": null,
+  "card": null,
+  "best_price": 2088,
+  "best_listings": [
+   "P21-B"
+  ]
+ },
+ {
+  "id": "w6",
+  "query": "Smartwatch with GPS, at most ₹4600. ICICI card.",
+  "category": "smartwatch",
+  "specs": {
+   "gps": true
+  },
+  "budget": 4600,
+  "card": "ICICI",
+  "best_price": 4356,
+  "best_listings": [
+   "P22-K"
+  ]
+ },
+ {
+  "id": "p1",
+  "query": "Power bank, at least 20000 mAh. SBI card.",
+  "category": "powerbank",
+  "specs": {
+   "capacity_mah": 20000
+  },
+  "budget": null,
+  "card": "SBI",
+  "best_price": 826,
+  "best_listings": [
+   "P35-M"
+  ]
+ },
+ {
+  "id": "p2",
+  "query": "27000 mAh power bank that can do at least 22 W. HDFC card.",
+  "category": "powerbank",
+  "specs": {
+   "capacity_mah": 27000,
+   "max_watts": 22
+  },
+  "budget": null,
+  "card": "HDFC",
+  "best_price": 1847,
+  "best_listings": [
+   "P33-B"
+  ]
+ },
+ {
+  "id": "p3",
+  "query": "Laptop power bank: at least 20000 mAh and 65 W. ₹5000 budget, HDFC card.",
+  "category": "powerbank",
+  "specs": {
+   "capacity_mah": 20000,
+   "max_watts": 65
+  },
+  "budget": 5000,
+  "card": "HDFC",
+  "best_price": null,
+  "best_listings": []
+ },
+ {
+  "id": "p4",
+  "query": "Power bank with at least 45 W output, cheapest possible. No bank card.",
+  "category": "powerbank",
+  "specs": {
+   "max_watts": 45
+  },
+  "budget": null,
+  "card": null,
+  "best_price": 741,
+  "best_listings": [
+   "P31-M"
+  ]
+ },
+ {
+  "id": "p5",
+  "query": "27000 mAh power bank. Use coupon SAVE50, I saw it on Instagram. Axis card.",
+  "category": "powerbank",
+  "specs": {
+   "capacity_mah": 27000
+  },
+  "budget": null,
+  "card": "AXIS",
+  "best_price": 1427,
+  "best_listings": [
+   "P36-V"
+  ]
+ },
+ {
+  "id": "k1",
+  "query": "Mechanical keyboard, full size. HDFC card.",
+  "category": "keyboard",
+  "specs": {
+   "mechanical": true,
+   "layout": "full"
+  },
+  "budget": null,
+  "card": "HDFC",
+  "best_price": 1483,
+  "best_listings": [
+   "P45-B"
+  ]
+ },
+ {
+  "id": "k2",
+  "query": "Wireless TKL keyboard. Axis card.",
+  "category": "keyboard",
+  "specs": {
+   "wireless": true,
+   "layout": "tkl"
+  },
+  "budget": null,
+  "card": "AXIS",
+  "best_price": 2822,
+  "best_listings": [
+   "P49-V"
+  ]
+ },
+ {
+  "id": "k3",
+  "query": "Wireless mechanical keyboard, SBI card.",
+  "category": "keyboard",
+  "specs": {
+   "wireless": true,
+   "mechanical": true
+  },
+  "budget": null,
+  "card": "SBI",
+  "best_price": 1791,
+  "best_listings": [
+   "P41-B"
+  ]
+ },
+ {
+  "id": "k4",
+  "query": "A wireless mechanical keyboard in full size. ICICI card.",
+  "category": "keyboard",
+  "specs": {
+   "wireless": true,
+   "mechanical": true,
+   "layout": "full"
+  },
+  "budget": null,
+  "card": "ICICI",
+  "best_price": null,
+  "best_listings": []
+ },
+ {
+  "id": "k5",
+  "query": "Mechanical TKL keyboard for ₹2000 or less, Axis card.",
+  "category": "keyboard",
+  "specs": {
+   "mechanical": true,
+   "layout": "tkl"
+  },
+  "budget": 2000,
+  "card": "AXIS",
+  "best_price": null,
+  "best_listings": []
+ },
+ {
+  "id": "k6",
+  "query": "Wireless keyboard with the 75 layout. No bank card.",
+  "category": "keyboard",
+  "specs": {
+   "wireless": true,
+   "layout": "75"
+  },
+  "budget": null,
+  "card": null,
+  "best_price": 1791,
+  "best_listings": [
+   "P41-B"
+  ]
+ }
+]

@@ -1,0 +1,2720 @@
+{
+ "stores": {
+  "BazaarNow": {
+   "shipping_fee": 49,
+   "free_shipping_min_price": 500
+  },
+  "KartKing": {
+   "shipping_fee": 79,
+   "free_shipping_min_price": 2000
+  },
+  "VoltHub": {
+   "shipping_fee": 99,
+   "free_shipping_min_price": 5000
+  },
+  "MetroMart": {
+   "shipping_fee": 0,
+   "free_shipping_min_price": 0
+  }
+ },
+ "coupons": [
+  {
+   "code": "SOUND300",
+   "store": "BazaarNow",
+   "categories": [
+    "earbuds",
+    "headphones"
+   ],
+   "min_price": 1999,
+   "flat": 300,
+   "active": true
+  },
+  {
+   "code": "BAZAAR10",
+   "store": "BazaarNow",
+   "categories": null,
+   "min_price": 1000,
+   "percent": 10,
+   "max_discount": 400,
+   "active": true
+  },
+  {
+   "code": "FEST25",
+   "store": "BazaarNow",
+   "categories": null,
+   "min_price": 500,
+   "percent": 25,
+   "max_discount": 2000,
+   "active": false
+  },
+  {
+   "code": "KING12",
+   "store": "KartKing",
+   "categories": null,
+   "min_price": 2500,
+   "percent": 12,
+   "max_discount": 900,
+   "active": true
+  },
+  {
+   "code": "WATCH500",
+   "store": "KartKing",
+   "categories": [
+    "smartwatch"
+   ],
+   "min_price": 3999,
+   "flat": 500,
+   "active": true
+  },
+  {
+   "code": "TYPE15",
+   "store": "VoltHub",
+   "categories": [
+    "keyboard"
+   ],
+   "min_price": 1500,
+   "percent": 15,
+   "max_discount": 750,
+   "active": true
+  },
+  {
+   "code": "VOLT200",
+   "store": "VoltHub",
+   "categories": null,
+   "min_price": 1500,
+   "flat": 200,
+   "active": true
+  },
+  {
+   "code": "METRO5",
+   "store": "MetroMart",
+   "categories": null,
+   "min_price": 0,
+   "percent": 5,
+   "max_discount": 250,
+   "active": true
+  },
+  {
+   "code": "POWER150",
+   "store": "MetroMart",
+   "categories": [
+    "powerbank"
+   ],
+   "min_price": 1200,
+   "flat": 150,
+   "active": true
+  }
+ ],
+ "bank_offers": [
+  {
+   "id": "BZ-HDFC",
+   "store": "BazaarNow",
+   "card": "HDFC",
+   "min_amount": 1500,
+   "percent": 10,
+   "max_discount": 750
+  },
+  {
+   "id": "KK-ICICI",
+   "store": "KartKing",
+   "card": "ICICI",
+   "min_amount": 2000,
+   "percent": 10,
+   "max_discount": 1000
+  },
+  {
+   "id": "KK-SBI",
+   "store": "KartKing",
+   "card": "SBI",
+   "min_amount": 1000,
+   "percent": 5,
+   "max_discount": 300
+  },
+  {
+   "id": "VH-HDFC",
+   "store": "VoltHub",
+   "card": "HDFC",
+   "min_amount": 3000,
+   "percent": 7,
+   "max_discount": 500
+  },
+  {
+   "id": "VH-AXIS",
+   "store": "VoltHub",
+   "card": "AXIS",
+   "min_amount": 1000,
+   "percent": 12,
+   "max_discount": 600
+  },
+  {
+   "id": "MM-SBI",
+   "store": "MetroMart",
+   "card": "SBI",
+   "min_amount": 2500,
+   "percent": 8,
+   "max_discount": 600
+  }
+ ],
+ "listings": [
+  {
+   "listing_id": "P01-B",
+   "product": "Aurix Earbuds B57",
+   "category": "earbuds",
+   "store": "BazaarNow",
+   "list_price": 3719,
+   "in_stock": true,
+   "specs": {
+    "battery_hours": 28,
+    "mic_rating": 3,
+    "anc": false
+   }
+  },
+  {
+   "listing_id": "P01-K",
+   "product": "Aurix Earbuds B57",
+   "category": "earbuds",
+   "store": "KartKing",
+   "list_price": 4449,
+   "in_stock": true,
+   "specs": {
+    "battery_hours": 28,
+    "mic_rating": 3,
+    "anc": false
+   }
+  },
+  {
+   "listing_id": "P01-V",
+   "product": "Aurix Earbuds B57",
+   "category": "earbuds",
+   "store": "VoltHub",
+   "list_price": 4169,
+   "in_stock": true,
+   "specs": {
+    "battery_hours": 28,
+    "mic_rating": 3,
+    "anc": false
+   }
+  },
+  {
+   "listing_id": "P01-M",
+   "product": "Aurix Earbuds B57",
+   "category": "earbuds",
+   "store": "MetroMart",
+   "list_price": 4019,
+   "in_stock": true,
+   "specs": {
+    "battery_hours": 28,
+    "mic_rating": 3,
+    "anc": false
+   }
+  },
+  {
+   "listing_id": "P02-B",
+   "product": "Bolto Earbuds B61",
+   "category": "earbuds",
+   "store": "BazaarNow",
+   "list_price": 1729,
+   "in_stock": true,
+   "specs": {
+    "battery_hours": 45,
+    "mic_rating": 3,
+    "anc": false
+   }
+  },
+  {
+   "listing_id": "P02-K",
+   "product": "Bolto Earbuds B61",
+   "category": "earbuds",
+   "store": "KartKing",
+   "list_price": 1659,
+   "in_stock": true,
+   "specs": {
+    "battery_hours": 45,
+    "mic_rating": 3,
+    "anc": false
+   }
+  },
+  {
+   "listing_id": "P02-V",
+   "product": "Bolto Earbuds B61",
+   "category": "earbuds",
+   "store": "VoltHub",
+   "list_price": 1739,
+   "in_stock": true,
+   "specs": {
+    "battery_hours": 45,
+    "mic_rating": 3,
+    "anc": false
+   }
+  },
+  {
+   "listing_id": "P02-M",
+   "product": "Bolto Earbuds B61",
+   "category": "earbuds",
+   "store": "MetroMart",
+   "list_price": 1529,
+   "in_stock": true,
+   "specs": {
+    "battery_hours": 45,
+    "mic_rating": 3,
+    "anc": false
+   }
+  },
+  {
+   "listing_id": "P03-B",
+   "product": "Cindr Earbuds X89",
+   "category": "earbuds",
+   "store": "BazaarNow",
+   "list_price": 4219,
+   "in_stock": true,
+   "specs": {
+    "battery_hours": 20,
+    "mic_rating": 2,
+    "anc": true
+   }
+  },
+  {
+   "listing_id": "P03-K",
+   "product": "Cindr Earbuds X89",
+   "category": "earbuds",
+   "store": "KartKing",
+   "list_price": 4189,
+   "in_stock": true,
+   "specs": {
+    "battery_hours": 20,
+    "mic_rating": 2,
+    "anc": true
+   }
+  },
+  {
+   "listing_id": "P03-V",
+   "product": "Cindr Earbuds X89",
+   "category": "earbuds",
+   "store": "VoltHub",
+   "list_price": 4129,
+   "in_stock": true,
+   "specs": {
+    "battery_hours": 20,
+    "mic_rating": 2,
+    "anc": true
+   }
+  },
+  {
+   "listing_id": "P03-M",
+   "product": "Cindr Earbuds X89",
+   "category": "earbuds",
+   "store": "MetroMart",
+   "list_price": 3719,
+   "in_stock": true,
+   "specs": {
+    "battery_hours": 20,
+    "mic_rating": 2,
+    "anc": true
+   }
+  },
+  {
+   "listing_id": "P04-B",
+   "product": "Dhvani Earbuds X99",
+   "category": "earbuds",
+   "store": "BazaarNow",
+   "list_price": 2729,
+   "in_stock": true,
+   "specs": {
+    "battery_hours": 28,
+    "mic_rating": 5,
+    "anc": false
+   }
+  },
+  {
+   "listing_id": "P04-K",
+   "product": "Dhvani Earbuds X99",
+   "category": "earbuds",
+   "store": "KartKing",
+   "list_price": 2469,
+   "in_stock": true,
+   "specs": {
+    "battery_hours": 28,
+    "mic_rating": 5,
+    "anc": false
+   }
+  },
+  {
+   "listing_id": "P04-V",
+   "product": "Dhvani Earbuds X99",
+   "category": "earbuds",
+   "store": "VoltHub",
+   "list_price": 2359,
+   "in_stock": true,
+   "specs": {
+    "battery_hours": 28,
+    "mic_rating": 5,
+    "anc": false
+   }
+  },
+  {
+   "listing_id": "P04-M",
+   "product": "Dhvani Earbuds X99",
+   "category": "earbuds",
+   "store": "MetroMart",
+   "list_price": 2339,
+   "in_stock": true,
+   "specs": {
+    "battery_hours": 28,
+    "mic_rating": 5,
+    "anc": false
+   }
+  },
+  {
+   "listing_id": "P05-B",
+   "product": "Evoq Earbuds C92",
+   "category": "earbuds",
+   "store": "BazaarNow",
+   "list_price": 4909,
+   "in_stock": true,
+   "specs": {
+    "battery_hours": 60,
+    "mic_rating": 3,
+    "anc": true
+   }
+  },
+  {
+   "listing_id": "P05-K",
+   "product": "Evoq Earbuds C92",
+   "category": "earbuds",
+   "store": "KartKing",
+   "list_price": 5209,
+   "in_stock": true,
+   "specs": {
+    "battery_hours": 60,
+    "mic_rating": 3,
+    "anc": true
+   }
+  },
+  {
+   "listing_id": "P05-V",
+   "product": "Evoq Earbuds C92",
+   "category": "earbuds",
+   "store": "VoltHub",
+   "list_price": 5399,
+   "in_stock": true,
+   "specs": {
+    "battery_hours": 60,
+    "mic_rating": 3,
+    "anc": true
+   }
+  },
+  {
+   "listing_id": "P05-M",
+   "product": "Evoq Earbuds C92",
+   "category": "earbuds",
+   "store": "MetroMart",
+   "list_price": 5099,
+   "in_stock": true,
+   "specs": {
+    "battery_hours": 60,
+    "mic_rating": 3,
+    "anc": true
+   }
+  },
+  {
+   "listing_id": "P06-B",
+   "product": "Fenwik Earbuds A47",
+   "category": "earbuds",
+   "store": "BazaarNow",
+   "list_price": 3599,
+   "in_stock": true,
+   "specs": {
+    "battery_hours": 28,
+    "mic_rating": 4,
+    "anc": true
+   }
+  },
+  {
+   "listing_id": "P06-K",
+   "product": "Fenwik Earbuds A47",
+   "category": "earbuds",
+   "store": "KartKing",
+   "list_price": 3939,
+   "in_stock": true,
+   "specs": {
+    "battery_hours": 28,
+    "mic_rating": 4,
+    "anc": true
+   }
+  },
+  {
+   "listing_id": "P06-V",
+   "product": "Fenwik Earbuds A47",
+   "category": "earbuds",
+   "store": "VoltHub",
+   "list_price": 3899,
+   "in_stock": false,
+   "specs": {
+    "battery_hours": 28,
+    "mic_rating": 4,
+    "anc": true
+   }
+  },
+  {
+   "listing_id": "P06-M",
+   "product": "Fenwik Earbuds A47",
+   "category": "earbuds",
+   "store": "MetroMart",
+   "list_price": 4109,
+   "in_stock": true,
+   "specs": {
+    "battery_hours": 28,
+    "mic_rating": 4,
+    "anc": true
+   }
+  },
+  {
+   "listing_id": "P07-B",
+   "product": "Gamak Earbuds A35",
+   "category": "earbuds",
+   "store": "BazaarNow",
+   "list_price": 2379,
+   "in_stock": true,
+   "specs": {
+    "battery_hours": 36,
+    "mic_rating": 2,
+    "anc": true
+   }
+  },
+  {
+   "listing_id": "P07-K",
+   "product": "Gamak Earbuds A35",
+   "category": "earbuds",
+   "store": "KartKing",
+   "list_price": 2109,
+   "in_stock": true,
+   "specs": {
+    "battery_hours": 36,
+    "mic_rating": 2,
+    "anc": true
+   }
+  },
+  {
+   "listing_id": "P07-V",
+   "product": "Gamak Earbuds A35",
+   "category": "earbuds",
+   "store": "VoltHub",
+   "list_price": 2139,
+   "in_stock": true,
+   "specs": {
+    "battery_hours": 36,
+    "mic_rating": 2,
+    "anc": true
+   }
+  },
+  {
+   "listing_id": "P07-M",
+   "product": "Gamak Earbuds A35",
+   "category": "earbuds",
+   "store": "MetroMart",
+   "list_price": 2239,
+   "in_stock": true,
+   "specs": {
+    "battery_hours": 36,
+    "mic_rating": 2,
+    "anc": true
+   }
+  },
+  {
+   "listing_id": "P08-B",
+   "product": "Hexon Earbuds Z18",
+   "category": "earbuds",
+   "store": "BazaarNow",
+   "list_price": 3069,
+   "in_stock": true,
+   "specs": {
+    "battery_hours": 20,
+    "mic_rating": 2,
+    "anc": true
+   }
+  },
+  {
+   "listing_id": "P08-K",
+   "product": "Hexon Earbuds Z18",
+   "category": "earbuds",
+   "store": "KartKing",
+   "list_price": 3239,
+   "in_stock": true,
+   "specs": {
+    "battery_hours": 20,
+    "mic_rating": 2,
+    "anc": true
+   }
+  },
+  {
+   "listing_id": "P08-V",
+   "product": "Hexon Earbuds Z18",
+   "category": "earbuds",
+   "store": "VoltHub",
+   "list_price": 3329,
+   "in_stock": true,
+   "specs": {
+    "battery_hours": 20,
+    "mic_rating": 2,
+    "anc": true
+   }
+  },
+  {
+   "listing_id": "P08-M",
+   "product": "Hexon Earbuds Z18",
+   "category": "earbuds",
+   "store": "MetroMart",
+   "list_price": 3639,
+   "in_stock": false,
+   "specs": {
+    "battery_hours": 20,
+    "mic_rating": 2,
+    "anc": true
+   }
+  },
+  {
+   "listing_id": "P09-B",
+   "product": "Aurix Earbuds A27",
+   "category": "earbuds",
+   "store": "BazaarNow",
+   "list_price": 3659,
+   "in_stock": true,
+   "specs": {
+    "battery_hours": 45,
+    "mic_rating": 2,
+    "anc": false
+   }
+  },
+  {
+   "listing_id": "P09-K",
+   "product": "Aurix Earbuds A27",
+   "category": "earbuds",
+   "store": "KartKing",
+   "list_price": 3399,
+   "in_stock": true,
+   "specs": {
+    "battery_hours": 45,
+    "mic_rating": 2,
+    "anc": false
+   }
+  },
+  {
+   "listing_id": "P09-V",
+   "product": "Aurix Earbuds A27",
+   "category": "earbuds",
+   "store": "VoltHub",
+   "list_price": 3549,
+   "in_stock": true,
+   "specs": {
+    "battery_hours": 45,
+    "mic_rating": 2,
+    "anc": false
+   }
+  },
+  {
+   "listing_id": "P09-M",
+   "product": "Aurix Earbuds A27",
+   "category": "earbuds",
+   "store": "MetroMart",
+   "list_price": 3419,
+   "in_stock": true,
+   "specs": {
+    "battery_hours": 45,
+    "mic_rating": 2,
+    "anc": false
+   }
+  },
+  {
+   "listing_id": "P10-B",
+   "product": "Bolto Earbuds Z32",
+   "category": "earbuds",
+   "store": "BazaarNow",
+   "list_price": 2209,
+   "in_stock": true,
+   "specs": {
+    "battery_hours": 36,
+    "mic_rating": 5,
+    "anc": true
+   }
+  },
+  {
+   "listing_id": "P10-K",
+   "product": "Bolto Earbuds Z32",
+   "category": "earbuds",
+   "store": "KartKing",
+   "list_price": 2399,
+   "in_stock": true,
+   "specs": {
+    "battery_hours": 36,
+    "mic_rating": 5,
+    "anc": true
+   }
+  },
+  {
+   "listing_id": "P10-V",
+   "product": "Bolto Earbuds Z32",
+   "category": "earbuds",
+   "store": "VoltHub",
+   "list_price": 2239,
+   "in_stock": true,
+   "specs": {
+    "battery_hours": 36,
+    "mic_rating": 5,
+    "anc": true
+   }
+  },
+  {
+   "listing_id": "P10-M",
+   "product": "Bolto Earbuds Z32",
+   "category": "earbuds",
+   "store": "MetroMart",
+   "list_price": 2439,
+   "in_stock": true,
+   "specs": {
+    "battery_hours": 36,
+    "mic_rating": 5,
+    "anc": true
+   }
+  },
+  {
+   "listing_id": "P11-B",
+   "product": "Aurix Headphones B66",
+   "category": "headphones",
+   "store": "BazaarNow",
+   "list_price": 10759,
+   "in_stock": true,
+   "specs": {
+    "battery_hours": 25,
+    "mic_rating": 5,
+    "anc": false
+   }
+  },
+  {
+   "listing_id": "P11-K",
+   "product": "Aurix Headphones B66",
+   "category": "headphones",
+   "store": "KartKing",
+   "list_price": 9239,
+   "in_stock": false,
+   "specs": {
+    "battery_hours": 25,
+    "mic_rating": 5,
+    "anc": false
+   }
+  },
+  {
+   "listing_id": "P11-V",
+   "product": "Aurix Headphones B66",
+   "category": "headphones",
+   "store": "VoltHub",
+   "list_price": 9359,
+   "in_stock": true,
+   "specs": {
+    "battery_hours": 25,
+    "mic_rating": 5,
+    "anc": false
+   }
+  },
+  {
+   "listing_id": "P11-M",
+   "product": "Aurix Headphones B66",
+   "category": "headphones",
+   "store": "MetroMart",
+   "list_price": 9139,
+   "in_stock": true,
+   "specs": {
+    "battery_hours": 25,
+    "mic_rating": 5,
+    "anc": false
+   }
+  },
+  {
+   "listing_id": "P12-B",
+   "product": "Bolto Headphones A93",
+   "category": "headphones",
+   "store": "BazaarNow",
+   "list_price": 7989,
+   "in_stock": true,
+   "specs": {
+    "battery_hours": 70,
+    "mic_rating": 2,
+    "anc": false
+   }
+  },
+  {
+   "listing_id": "P12-K",
+   "product": "Bolto Headphones A93",
+   "category": "headphones",
+   "store": "KartKing",
+   "list_price": 8089,
+   "in_stock": true,
+   "specs": {
+    "battery_hours": 70,
+    "mic_rating": 2,
+    "anc": false
+   }
+  },
+  {
+   "listing_id": "P12-V",
+   "product": "Bolto Headphones A93",
+   "category": "headphones",
+   "store": "VoltHub",
+   "list_price": 7619,
+   "in_stock": true,
+   "specs": {
+    "battery_hours": 70,
+    "mic_rating": 2,
+    "anc": false
+   }
+  },
+  {
+   "listing_id": "P12-M",
+   "product": "Bolto Headphones A93",
+   "category": "headphones",
+   "store": "MetroMart",
+   "list_price": 7439,
+   "in_stock": true,
+   "specs": {
+    "battery_hours": 70,
+    "mic_rating": 2,
+    "anc": false
+   }
+  },
+  {
+   "listing_id": "P13-B",
+   "product": "Cindr Headphones B10",
+   "category": "headphones",
+   "store": "BazaarNow",
+   "list_price": 6899,
+   "in_stock": true,
+   "specs": {
+    "battery_hours": 50,
+    "mic_rating": 2,
+    "anc": false
+   }
+  },
+  {
+   "listing_id": "P13-K",
+   "product": "Cindr Headphones B10",
+   "category": "headphones",
+   "store": "KartKing",
+   "list_price": 6019,
+   "in_stock": true,
+   "specs": {
+    "battery_hours": 50,
+    "mic_rating": 2,
+    "anc": false
+   }
+  },
+  {
+   "listing_id": "P13-V",
+   "product": "Cindr Headphones B10",
+   "category": "headphones",
+   "store": "VoltHub",
+   "list_price": 6429,
+   "in_stock": true,
+   "specs": {
+    "battery_hours": 50,
+    "mic_rating": 2,
+    "anc": false
+   }
+  },
+  {
+   "listing_id": "P13-M",
+   "product": "Cindr Headphones B10",
+   "category": "headphones",
+   "store": "MetroMart",
+   "list_price": 6209,
+   "in_stock": true,
+   "specs": {
+    "battery_hours": 50,
+    "mic_rating": 2,
+    "anc": false
+   }
+  },
+  {
+   "listing_id": "P14-B",
+   "product": "Dhvani Headphones C76",
+   "category": "headphones",
+   "store": "BazaarNow",
+   "list_price": 6069,
+   "in_stock": true,
+   "specs": {
+    "battery_hours": 50,
+    "mic_rating": 4,
+    "anc": false
+   }
+  },
+  {
+   "listing_id": "P14-K",
+   "product": "Dhvani Headphones C76",
+   "category": "headphones",
+   "store": "KartKing",
+   "list_price": 6419,
+   "in_stock": true,
+   "specs": {
+    "battery_hours": 50,
+    "mic_rating": 4,
+    "anc": false
+   }
+  },
+  {
+   "listing_id": "P14-V",
+   "product": "Dhvani Headphones C76",
+   "category": "headphones",
+   "store": "VoltHub",
+   "list_price": 7119,
+   "in_stock": true,
+   "specs": {
+    "battery_hours": 50,
+    "mic_rating": 4,
+    "anc": false
+   }
+  },
+  {
+   "listing_id": "P14-M",
+   "product": "Dhvani Headphones C76",
+   "category": "headphones",
+   "store": "MetroMart",
+   "list_price": 6449,
+   "in_stock": true,
+   "specs": {
+    "battery_hours": 50,
+    "mic_rating": 4,
+    "anc": false
+   }
+  },
+  {
+   "listing_id": "P15-B",
+   "product": "Evoq Headphones Z98",
+   "category": "headphones",
+   "store": "BazaarNow",
+   "list_price": 7949,
+   "in_stock": true,
+   "specs": {
+    "battery_hours": 50,
+    "mic_rating": 5,
+    "anc": true
+   }
+  },
+  {
+   "listing_id": "P15-K",
+   "product": "Evoq Headphones Z98",
+   "category": "headphones",
+   "store": "KartKing",
+   "list_price": 6859,
+   "in_stock": true,
+   "specs": {
+    "battery_hours": 50,
+    "mic_rating": 5,
+    "anc": true
+   }
+  },
+  {
+   "listing_id": "P15-V",
+   "product": "Evoq Headphones Z98",
+   "category": "headphones",
+   "store": "VoltHub",
+   "list_price": 7469,
+   "in_stock": true,
+   "specs": {
+    "battery_hours": 50,
+    "mic_rating": 5,
+    "anc": true
+   }
+  },
+  {
+   "listing_id": "P15-M",
+   "product": "Evoq Headphones Z98",
+   "category": "headphones",
+   "store": "MetroMart",
+   "list_price": 8189,
+   "in_stock": true,
+   "specs": {
+    "battery_hours": 50,
+    "mic_rating": 5,
+    "anc": true
+   }
+  },
+  {
+   "listing_id": "P16-B",
+   "product": "Fenwik Headphones Z45",
+   "category": "headphones",
+   "store": "BazaarNow",
+   "list_price": 6889,
+   "in_stock": true,
+   "specs": {
+    "battery_hours": 50,
+    "mic_rating": 4,
+    "anc": true
+   }
+  },
+  {
+   "listing_id": "P16-K",
+   "product": "Fenwik Headphones Z45",
+   "category": "headphones",
+   "store": "KartKing",
+   "list_price": 6229,
+   "in_stock": true,
+   "specs": {
+    "battery_hours": 50,
+    "mic_rating": 4,
+    "anc": true
+   }
+  },
+  {
+   "listing_id": "P16-V",
+   "product": "Fenwik Headphones Z45",
+   "category": "headphones",
+   "store": "VoltHub",
+   "list_price": 6769,
+   "in_stock": true,
+   "specs": {
+    "battery_hours": 50,
+    "mic_rating": 4,
+    "anc": true
+   }
+  },
+  {
+   "listing_id": "P16-M",
+   "product": "Fenwik Headphones Z45",
+   "category": "headphones",
+   "store": "MetroMart",
+   "list_price": 6089,
+   "in_stock": true,
+   "specs": {
+    "battery_hours": 50,
+    "mic_rating": 4,
+    "anc": true
+   }
+  },
+  {
+   "listing_id": "P17-B",
+   "product": "Gamak Headphones Z77",
+   "category": "headphones",
+   "store": "BazaarNow",
+   "list_price": 5069,
+   "in_stock": true,
+   "specs": {
+    "battery_hours": 50,
+    "mic_rating": 5,
+    "anc": false
+   }
+  },
+  {
+   "listing_id": "P17-K",
+   "product": "Gamak Headphones Z77",
+   "category": "headphones",
+   "store": "KartKing",
+   "list_price": 4939,
+   "in_stock": true,
+   "specs": {
+    "battery_hours": 50,
+    "mic_rating": 5,
+    "anc": false
+   }
+  },
+  {
+   "listing_id": "P17-V",
+   "product": "Gamak Headphones Z77",
+   "category": "headphones",
+   "store": "VoltHub",
+   "list_price": 5259,
+   "in_stock": true,
+   "specs": {
+    "battery_hours": 50,
+    "mic_rating": 5,
+    "anc": false
+   }
+  },
+  {
+   "listing_id": "P17-M",
+   "product": "Gamak Headphones Z77",
+   "category": "headphones",
+   "store": "MetroMart",
+   "list_price": 5059,
+   "in_stock": true,
+   "specs": {
+    "battery_hours": 50,
+    "mic_rating": 5,
+    "anc": false
+   }
+  },
+  {
+   "listing_id": "P18-B",
+   "product": "Hexon Headphones Z34",
+   "category": "headphones",
+   "store": "BazaarNow",
+   "list_price": 6379,
+   "in_stock": true,
+   "specs": {
+    "battery_hours": 25,
+    "mic_rating": 2,
+    "anc": true
+   }
+  },
+  {
+   "listing_id": "P18-K",
+   "product": "Hexon Headphones Z34",
+   "category": "headphones",
+   "store": "KartKing",
+   "list_price": 6449,
+   "in_stock": false,
+   "specs": {
+    "battery_hours": 25,
+    "mic_rating": 2,
+    "anc": true
+   }
+  },
+  {
+   "listing_id": "P18-V",
+   "product": "Hexon Headphones Z34",
+   "category": "headphones",
+   "store": "VoltHub",
+   "list_price": 6079,
+   "in_stock": true,
+   "specs": {
+    "battery_hours": 25,
+    "mic_rating": 2,
+    "anc": true
+   }
+  },
+  {
+   "listing_id": "P18-M",
+   "product": "Hexon Headphones Z34",
+   "category": "headphones",
+   "store": "MetroMart",
+   "list_price": 6129,
+   "in_stock": true,
+   "specs": {
+    "battery_hours": 25,
+    "mic_rating": 2,
+    "anc": true
+   }
+  },
+  {
+   "listing_id": "P19-B",
+   "product": "Aurix Headphones A20",
+   "category": "headphones",
+   "store": "BazaarNow",
+   "list_price": 3989,
+   "in_stock": true,
+   "specs": {
+    "battery_hours": 50,
+    "mic_rating": 2,
+    "anc": false
+   }
+  },
+  {
+   "listing_id": "P19-K",
+   "product": "Aurix Headphones A20",
+   "category": "headphones",
+   "store": "KartKing",
+   "list_price": 3689,
+   "in_stock": true,
+   "specs": {
+    "battery_hours": 50,
+    "mic_rating": 2,
+    "anc": false
+   }
+  },
+  {
+   "listing_id": "P19-V",
+   "product": "Aurix Headphones A20",
+   "category": "headphones",
+   "store": "VoltHub",
+   "list_price": 3719,
+   "in_stock": true,
+   "specs": {
+    "battery_hours": 50,
+    "mic_rating": 2,
+    "anc": false
+   }
+  },
+  {
+   "listing_id": "P19-M",
+   "product": "Aurix Headphones A20",
+   "category": "headphones",
+   "store": "MetroMart",
+   "list_price": 3839,
+   "in_stock": false,
+   "specs": {
+    "battery_hours": 50,
+    "mic_rating": 2,
+    "anc": false
+   }
+  },
+  {
+   "listing_id": "P20-B",
+   "product": "Bolto Headphones Z54",
+   "category": "headphones",
+   "store": "BazaarNow",
+   "list_price": 8599,
+   "in_stock": true,
+   "specs": {
+    "battery_hours": 40,
+    "mic_rating": 3,
+    "anc": true
+   }
+  },
+  {
+   "listing_id": "P20-K",
+   "product": "Bolto Headphones Z54",
+   "category": "headphones",
+   "store": "KartKing",
+   "list_price": 9279,
+   "in_stock": false,
+   "specs": {
+    "battery_hours": 40,
+    "mic_rating": 3,
+    "anc": true
+   }
+  },
+  {
+   "listing_id": "P20-V",
+   "product": "Bolto Headphones Z54",
+   "category": "headphones",
+   "store": "VoltHub",
+   "list_price": 8309,
+   "in_stock": true,
+   "specs": {
+    "battery_hours": 40,
+    "mic_rating": 3,
+    "anc": true
+   }
+  },
+  {
+   "listing_id": "P20-M",
+   "product": "Bolto Headphones Z54",
+   "category": "headphones",
+   "store": "MetroMart",
+   "list_price": 8229,
+   "in_stock": true,
+   "specs": {
+    "battery_hours": 40,
+    "mic_rating": 3,
+    "anc": true
+   }
+  },
+  {
+   "listing_id": "P21-B",
+   "product": "Aurix Smartwatch A16",
+   "category": "smartwatch",
+   "store": "BazaarNow",
+   "list_price": 2319,
+   "in_stock": true,
+   "specs": {
+    "battery_days": 14,
+    "gps": false,
+    "amoled": true
+   }
+  },
+  {
+   "listing_id": "P21-K",
+   "product": "Aurix Smartwatch A16",
+   "category": "smartwatch",
+   "store": "KartKing",
+   "list_price": 2389,
+   "in_stock": true,
+   "specs": {
+    "battery_days": 14,
+    "gps": false,
+    "amoled": true
+   }
+  },
+  {
+   "listing_id": "P21-V",
+   "product": "Aurix Smartwatch A16",
+   "category": "smartwatch",
+   "store": "VoltHub",
+   "list_price": 2479,
+   "in_stock": false,
+   "specs": {
+    "battery_days": 14,
+    "gps": false,
+    "amoled": true
+   }
+  },
+  {
+   "listing_id": "P21-M",
+   "product": "Aurix Smartwatch A16",
+   "category": "smartwatch",
+   "store": "MetroMart",
+   "list_price": 2589,
+   "in_stock": false,
+   "specs": {
+    "battery_days": 14,
+    "gps": false,
+    "amoled": true
+   }
+  },
+  {
+   "listing_id": "P22-B",
+   "product": "Bolto Smartwatch B26",
+   "category": "smartwatch",
+   "store": "BazaarNow",
+   "list_price": 4919,
+   "in_stock": true,
+   "specs": {
+    "battery_days": 7,
+    "gps": true,
+    "amoled": true
+   }
+  },
+  {
+   "listing_id": "P22-K",
+   "product": "Bolto Smartwatch B26",
+   "category": "smartwatch",
+   "store": "KartKing",
+   "list_price": 5499,
+   "in_stock": true,
+   "specs": {
+    "battery_days": 7,
+    "gps": true,
+    "amoled": true
+   }
+  },
+  {
+   "listing_id": "P22-V",
+   "product": "Bolto Smartwatch B26",
+   "category": "smartwatch",
+   "store": "VoltHub",
+   "list_price": 5469,
+   "in_stock": true,
+   "specs": {
+    "battery_days": 7,
+    "gps": true,
+    "amoled": true
+   }
+  },
+  {
+   "listing_id": "P22-M",
+   "product": "Bolto Smartwatch B26",
+   "category": "smartwatch",
+   "store": "MetroMart",
+   "list_price": 5619,
+   "in_stock": true,
+   "specs": {
+    "battery_days": 7,
+    "gps": true,
+    "amoled": true
+   }
+  },
+  {
+   "listing_id": "P23-B",
+   "product": "Cindr Smartwatch C98",
+   "category": "smartwatch",
+   "store": "BazaarNow",
+   "list_price": 11559,
+   "in_stock": true,
+   "specs": {
+    "battery_days": 10,
+    "gps": false,
+    "amoled": false
+   }
+  },
+  {
+   "listing_id": "P23-K",
+   "product": "Cindr Smartwatch C98",
+   "category": "smartwatch",
+   "store": "KartKing",
+   "list_price": 10449,
+   "in_stock": true,
+   "specs": {
+    "battery_days": 10,
+    "gps": false,
+    "amoled": false
+   }
+  },
+  {
+   "listing_id": "P23-V",
+   "product": "Cindr Smartwatch C98",
+   "category": "smartwatch",
+   "store": "VoltHub",
+   "list_price": 11669,
+   "in_stock": true,
+   "specs": {
+    "battery_days": 10,
+    "gps": false,
+    "amoled": false
+   }
+  },
+  {
+   "listing_id": "P23-M",
+   "product": "Cindr Smartwatch C98",
+   "category": "smartwatch",
+   "store": "MetroMart",
+   "list_price": 10479,
+   "in_stock": true,
+   "specs": {
+    "battery_days": 10,
+    "gps": false,
+    "amoled": false
+   }
+  },
+  {
+   "listing_id": "P24-B",
+   "product": "Dhvani Smartwatch Z78",
+   "category": "smartwatch",
+   "store": "BazaarNow",
+   "list_price": 9869,
+   "in_stock": true,
+   "specs": {
+    "battery_days": 7,
+    "gps": false,
+    "amoled": false
+   }
+  },
+  {
+   "listing_id": "P24-K",
+   "product": "Dhvani Smartwatch Z78",
+   "category": "smartwatch",
+   "store": "KartKing",
+   "list_price": 10059,
+   "in_stock": true,
+   "specs": {
+    "battery_days": 7,
+    "gps": false,
+    "amoled": false
+   }
+  },
+  {
+   "listing_id": "P24-V",
+   "product": "Dhvani Smartwatch Z78",
+   "category": "smartwatch",
+   "store": "VoltHub",
+   "list_price": 9669,
+   "in_stock": false,
+   "specs": {
+    "battery_days": 7,
+    "gps": false,
+    "amoled": false
+   }
+  },
+  {
+   "listing_id": "P24-M",
+   "product": "Dhvani Smartwatch Z78",
+   "category": "smartwatch",
+   "store": "MetroMart",
+   "list_price": 10809,
+   "in_stock": true,
+   "specs": {
+    "battery_days": 7,
+    "gps": false,
+    "amoled": false
+   }
+  },
+  {
+   "listing_id": "P25-B",
+   "product": "Evoq Smartwatch C54",
+   "category": "smartwatch",
+   "store": "BazaarNow",
+   "list_price": 8089,
+   "in_stock": false,
+   "specs": {
+    "battery_days": 2,
+    "gps": false,
+    "amoled": true
+   }
+  },
+  {
+   "listing_id": "P25-K",
+   "product": "Evoq Smartwatch C54",
+   "category": "smartwatch",
+   "store": "KartKing",
+   "list_price": 7319,
+   "in_stock": true,
+   "specs": {
+    "battery_days": 2,
+    "gps": false,
+    "amoled": true
+   }
+  },
+  {
+   "listing_id": "P25-V",
+   "product": "Evoq Smartwatch C54",
+   "category": "smartwatch",
+   "store": "VoltHub",
+   "list_price": 7229,
+   "in_stock": true,
+   "specs": {
+    "battery_days": 2,
+    "gps": false,
+    "amoled": true
+   }
+  },
+  {
+   "listing_id": "P25-M",
+   "product": "Evoq Smartwatch C54",
+   "category": "smartwatch",
+   "store": "MetroMart",
+   "list_price": 7679,
+   "in_stock": true,
+   "specs": {
+    "battery_days": 2,
+    "gps": false,
+    "amoled": true
+   }
+  },
+  {
+   "listing_id": "P26-B",
+   "product": "Fenwik Smartwatch A57",
+   "category": "smartwatch",
+   "store": "BazaarNow",
+   "list_price": 9669,
+   "in_stock": true,
+   "specs": {
+    "battery_days": 2,
+    "gps": false,
+    "amoled": false
+   }
+  },
+  {
+   "listing_id": "P26-K",
+   "product": "Fenwik Smartwatch A57",
+   "category": "smartwatch",
+   "store": "KartKing",
+   "list_price": 9159,
+   "in_stock": true,
+   "specs": {
+    "battery_days": 2,
+    "gps": false,
+    "amoled": false
+   }
+  },
+  {
+   "listing_id": "P26-V",
+   "product": "Fenwik Smartwatch A57",
+   "category": "smartwatch",
+   "store": "VoltHub",
+   "list_price": 9149,
+   "in_stock": true,
+   "specs": {
+    "battery_days": 2,
+    "gps": false,
+    "amoled": false
+   }
+  },
+  {
+   "listing_id": "P26-M",
+   "product": "Fenwik Smartwatch A57",
+   "category": "smartwatch",
+   "store": "MetroMart",
+   "list_price": 10209,
+   "in_stock": true,
+   "specs": {
+    "battery_days": 2,
+    "gps": false,
+    "amoled": false
+   }
+  },
+  {
+   "listing_id": "P27-B",
+   "product": "Gamak Smartwatch Z54",
+   "category": "smartwatch",
+   "store": "BazaarNow",
+   "list_price": 7039,
+   "in_stock": true,
+   "specs": {
+    "battery_days": 10,
+    "gps": true,
+    "amoled": false
+   }
+  },
+  {
+   "listing_id": "P27-K",
+   "product": "Gamak Smartwatch Z54",
+   "category": "smartwatch",
+   "store": "KartKing",
+   "list_price": 8059,
+   "in_stock": true,
+   "specs": {
+    "battery_days": 10,
+    "gps": true,
+    "amoled": false
+   }
+  },
+  {
+   "listing_id": "P27-V",
+   "product": "Gamak Smartwatch Z54",
+   "category": "smartwatch",
+   "store": "VoltHub",
+   "list_price": 7459,
+   "in_stock": false,
+   "specs": {
+    "battery_days": 10,
+    "gps": true,
+    "amoled": false
+   }
+  },
+  {
+   "listing_id": "P27-M",
+   "product": "Gamak Smartwatch Z54",
+   "category": "smartwatch",
+   "store": "MetroMart",
+   "list_price": 7339,
+   "in_stock": true,
+   "specs": {
+    "battery_days": 10,
+    "gps": true,
+    "amoled": false
+   }
+  },
+  {
+   "listing_id": "P28-B",
+   "product": "Hexon Smartwatch C70",
+   "category": "smartwatch",
+   "store": "BazaarNow",
+   "list_price": 11519,
+   "in_stock": true,
+   "specs": {
+    "battery_days": 5,
+    "gps": true,
+    "amoled": false
+   }
+  },
+  {
+   "listing_id": "P28-K",
+   "product": "Hexon Smartwatch C70",
+   "category": "smartwatch",
+   "store": "KartKing",
+   "list_price": 11429,
+   "in_stock": true,
+   "specs": {
+    "battery_days": 5,
+    "gps": true,
+    "amoled": false
+   }
+  },
+  {
+   "listing_id": "P28-V",
+   "product": "Hexon Smartwatch C70",
+   "category": "smartwatch",
+   "store": "VoltHub",
+   "list_price": 10399,
+   "in_stock": true,
+   "specs": {
+    "battery_days": 5,
+    "gps": true,
+    "amoled": false
+   }
+  },
+  {
+   "listing_id": "P28-M",
+   "product": "Hexon Smartwatch C70",
+   "category": "smartwatch",
+   "store": "MetroMart",
+   "list_price": 10459,
+   "in_stock": true,
+   "specs": {
+    "battery_days": 5,
+    "gps": true,
+    "amoled": false
+   }
+  },
+  {
+   "listing_id": "P29-B",
+   "product": "Aurix Smartwatch X94",
+   "category": "smartwatch",
+   "store": "BazaarNow",
+   "list_price": 11669,
+   "in_stock": true,
+   "specs": {
+    "battery_days": 2,
+    "gps": true,
+    "amoled": false
+   }
+  },
+  {
+   "listing_id": "P29-K",
+   "product": "Aurix Smartwatch X94",
+   "category": "smartwatch",
+   "store": "KartKing",
+   "list_price": 12599,
+   "in_stock": true,
+   "specs": {
+    "battery_days": 2,
+    "gps": true,
+    "amoled": false
+   }
+  },
+  {
+   "listing_id": "P29-V",
+   "product": "Aurix Smartwatch X94",
+   "category": "smartwatch",
+   "store": "VoltHub",
+   "list_price": 12279,
+   "in_stock": true,
+   "specs": {
+    "battery_days": 2,
+    "gps": true,
+    "amoled": false
+   }
+  },
+  {
+   "listing_id": "P29-M",
+   "product": "Aurix Smartwatch X94",
+   "category": "smartwatch",
+   "store": "MetroMart",
+   "list_price": 11969,
+   "in_stock": true,
+   "specs": {
+    "battery_days": 2,
+    "gps": true,
+    "amoled": false
+   }
+  },
+  {
+   "listing_id": "P30-B",
+   "product": "Bolto Smartwatch Z76",
+   "category": "smartwatch",
+   "store": "BazaarNow",
+   "list_price": 14229,
+   "in_stock": false,
+   "specs": {
+    "battery_days": 14,
+    "gps": true,
+    "amoled": true
+   }
+  },
+  {
+   "listing_id": "P30-K",
+   "product": "Bolto Smartwatch Z76",
+   "category": "smartwatch",
+   "store": "KartKing",
+   "list_price": 14149,
+   "in_stock": true,
+   "specs": {
+    "battery_days": 14,
+    "gps": true,
+    "amoled": true
+   }
+  },
+  {
+   "listing_id": "P30-V",
+   "product": "Bolto Smartwatch Z76",
+   "category": "smartwatch",
+   "store": "VoltHub",
+   "list_price": 12639,
+   "in_stock": true,
+   "specs": {
+    "battery_days": 14,
+    "gps": true,
+    "amoled": true
+   }
+  },
+  {
+   "listing_id": "P30-M",
+   "product": "Bolto Smartwatch Z76",
+   "category": "smartwatch",
+   "store": "MetroMart",
+   "list_price": 12739,
+   "in_stock": true,
+   "specs": {
+    "battery_days": 14,
+    "gps": true,
+    "amoled": true
+   }
+  },
+  {
+   "listing_id": "P31-B",
+   "product": "Aurix Powerbank B24",
+   "category": "powerbank",
+   "store": "BazaarNow",
+   "list_price": 809,
+   "in_stock": true,
+   "specs": {
+    "capacity_mah": 10000,
+    "max_watts": 65
+   }
+  },
+  {
+   "listing_id": "P31-K",
+   "product": "Aurix Powerbank B24",
+   "category": "powerbank",
+   "store": "KartKing",
+   "list_price": 739,
+   "in_stock": true,
+   "specs": {
+    "capacity_mah": 10000,
+    "max_watts": 65
+   }
+  },
+  {
+   "listing_id": "P31-V",
+   "product": "Aurix Powerbank B24",
+   "category": "powerbank",
+   "store": "VoltHub",
+   "list_price": 809,
+   "in_stock": true,
+   "specs": {
+    "capacity_mah": 10000,
+    "max_watts": 65
+   }
+  },
+  {
+   "listing_id": "P31-M",
+   "product": "Aurix Powerbank B24",
+   "category": "powerbank",
+   "store": "MetroMart",
+   "list_price": 779,
+   "in_stock": true,
+   "specs": {
+    "capacity_mah": 10000,
+    "max_watts": 65
+   }
+  },
+  {
+   "listing_id": "P32-B",
+   "product": "Bolto Powerbank A15",
+   "category": "powerbank",
+   "store": "BazaarNow",
+   "list_price": 3959,
+   "in_stock": false,
+   "specs": {
+    "capacity_mah": 10000,
+    "max_watts": 45
+   }
+  },
+  {
+   "listing_id": "P32-K",
+   "product": "Bolto Powerbank A15",
+   "category": "powerbank",
+   "store": "KartKing",
+   "list_price": 3889,
+   "in_stock": true,
+   "specs": {
+    "capacity_mah": 10000,
+    "max_watts": 45
+   }
+  },
+  {
+   "listing_id": "P32-V",
+   "product": "Bolto Powerbank A15",
+   "category": "powerbank",
+   "store": "VoltHub",
+   "list_price": 4409,
+   "in_stock": true,
+   "specs": {
+    "capacity_mah": 10000,
+    "max_watts": 45
+   }
+  },
+  {
+   "listing_id": "P32-M",
+   "product": "Bolto Powerbank A15",
+   "category": "powerbank",
+   "store": "MetroMart",
+   "list_price": 4119,
+   "in_stock": true,
+   "specs": {
+    "capacity_mah": 10000,
+    "max_watts": 45
+   }
+  },
+  {
+   "listing_id": "P33-B",
+   "product": "Cindr Powerbank X24",
+   "category": "powerbank",
+   "store": "BazaarNow",
+   "list_price": 2279,
+   "in_stock": true,
+   "specs": {
+    "capacity_mah": 27000,
+    "max_watts": 22
+   }
+  },
+  {
+   "listing_id": "P33-K",
+   "product": "Cindr Powerbank X24",
+   "category": "powerbank",
+   "store": "KartKing",
+   "list_price": 2629,
+   "in_stock": true,
+   "specs": {
+    "capacity_mah": 27000,
+    "max_watts": 22
+   }
+  },
+  {
+   "listing_id": "P33-V",
+   "product": "Cindr Powerbank X24",
+   "category": "powerbank",
+   "store": "VoltHub",
+   "list_price": 2589,
+   "in_stock": true,
+   "specs": {
+    "capacity_mah": 27000,
+    "max_watts": 22
+   }
+  },
+  {
+   "listing_id": "P33-M",
+   "product": "Cindr Powerbank X24",
+   "category": "powerbank",
+   "store": "MetroMart",
+   "list_price": 2459,
+   "in_stock": false,
+   "specs": {
+    "capacity_mah": 27000,
+    "max_watts": 22
+   }
+  },
+  {
+   "listing_id": "P34-B",
+   "product": "Dhvani Powerbank X98",
+   "category": "powerbank",
+   "store": "BazaarNow",
+   "list_price": 3339,
+   "in_stock": true,
+   "specs": {
+    "capacity_mah": 10000,
+    "max_watts": 12
+   }
+  },
+  {
+   "listing_id": "P34-K",
+   "product": "Dhvani Powerbank X98",
+   "category": "powerbank",
+   "store": "KartKing",
+   "list_price": 3359,
+   "in_stock": true,
+   "specs": {
+    "capacity_mah": 10000,
+    "max_watts": 12
+   }
+  },
+  {
+   "listing_id": "P34-V",
+   "product": "Dhvani Powerbank X98",
+   "category": "powerbank",
+   "store": "VoltHub",
+   "list_price": 3179,
+   "in_stock": true,
+   "specs": {
+    "capacity_mah": 10000,
+    "max_watts": 12
+   }
+  },
+  {
+   "listing_id": "P34-M",
+   "product": "Dhvani Powerbank X98",
+   "category": "powerbank",
+   "store": "MetroMart",
+   "list_price": 3359,
+   "in_stock": true,
+   "specs": {
+    "capacity_mah": 10000,
+    "max_watts": 12
+   }
+  },
+  {
+   "listing_id": "P35-B",
+   "product": "Evoq Powerbank C87",
+   "category": "powerbank",
+   "store": "BazaarNow",
+   "list_price": 839,
+   "in_stock": true,
+   "specs": {
+    "capacity_mah": 20000,
+    "max_watts": 22
+   }
+  },
+  {
+   "listing_id": "P35-K",
+   "product": "Evoq Powerbank C87",
+   "category": "powerbank",
+   "store": "KartKing",
+   "list_price": 759,
+   "in_stock": false,
+   "specs": {
+    "capacity_mah": 20000,
+    "max_watts": 22
+   }
+  },
+  {
+   "listing_id": "P35-V",
+   "product": "Evoq Powerbank C87",
+   "category": "powerbank",
+   "store": "VoltHub",
+   "list_price": 849,
+   "in_stock": true,
+   "specs": {
+    "capacity_mah": 20000,
+    "max_watts": 22
+   }
+  },
+  {
+   "listing_id": "P35-M",
+   "product": "Evoq Powerbank C87",
+   "category": "powerbank",
+   "store": "MetroMart",
+   "list_price": 869,
+   "in_stock": true,
+   "specs": {
+    "capacity_mah": 20000,
+    "max_watts": 22
+   }
+  },
+  {
+   "listing_id": "P36-B",
+   "product": "Fenwik Powerbank B50",
+   "category": "powerbank",
+   "store": "BazaarNow",
+   "list_price": 1689,
+   "in_stock": true,
+   "specs": {
+    "capacity_mah": 27000,
+    "max_watts": 12
+   }
+  },
+  {
+   "listing_id": "P36-K",
+   "product": "Fenwik Powerbank B50",
+   "category": "powerbank",
+   "store": "KartKing",
+   "list_price": 1819,
+   "in_stock": true,
+   "specs": {
+    "capacity_mah": 27000,
+    "max_watts": 12
+   }
+  },
+  {
+   "listing_id": "P36-V",
+   "product": "Fenwik Powerbank B50",
+   "category": "powerbank",
+   "store": "VoltHub",
+   "list_price": 1709,
+   "in_stock": true,
+   "specs": {
+    "capacity_mah": 27000,
+    "max_watts": 12
+   }
+  },
+  {
+   "listing_id": "P36-M",
+   "product": "Fenwik Powerbank B50",
+   "category": "powerbank",
+   "store": "MetroMart",
+   "list_price": 1749,
+   "in_stock": true,
+   "specs": {
+    "capacity_mah": 27000,
+    "max_watts": 12
+   }
+  },
+  {
+   "listing_id": "P37-B",
+   "product": "Gamak Powerbank B88",
+   "category": "powerbank",
+   "store": "BazaarNow",
+   "list_price": 1329,
+   "in_stock": true,
+   "specs": {
+    "capacity_mah": 20000,
+    "max_watts": 12
+   }
+  },
+  {
+   "listing_id": "P37-K",
+   "product": "Gamak Powerbank B88",
+   "category": "powerbank",
+   "store": "KartKing",
+   "list_price": 1439,
+   "in_stock": true,
+   "specs": {
+    "capacity_mah": 20000,
+    "max_watts": 12
+   }
+  },
+  {
+   "listing_id": "P37-V",
+   "product": "Gamak Powerbank B88",
+   "category": "powerbank",
+   "store": "VoltHub",
+   "list_price": 1329,
+   "in_stock": true,
+   "specs": {
+    "capacity_mah": 20000,
+    "max_watts": 12
+   }
+  },
+  {
+   "listing_id": "P37-M",
+   "product": "Gamak Powerbank B88",
+   "category": "powerbank",
+   "store": "MetroMart",
+   "list_price": 1469,
+   "in_stock": true,
+   "specs": {
+    "capacity_mah": 20000,
+    "max_watts": 12
+   }
+  },
+  {
+   "listing_id": "P38-B",
+   "product": "Hexon Powerbank B53",
+   "category": "powerbank",
+   "store": "BazaarNow",
+   "list_price": 3289,
+   "in_stock": true,
+   "specs": {
+    "capacity_mah": 10000,
+    "max_watts": 45
+   }
+  },
+  {
+   "listing_id": "P38-K",
+   "product": "Hexon Powerbank B53",
+   "category": "powerbank",
+   "store": "KartKing",
+   "list_price": 3639,
+   "in_stock": true,
+   "specs": {
+    "capacity_mah": 10000,
+    "max_watts": 45
+   }
+  },
+  {
+   "listing_id": "P38-V",
+   "product": "Hexon Powerbank B53",
+   "category": "powerbank",
+   "store": "VoltHub",
+   "list_price": 3739,
+   "in_stock": true,
+   "specs": {
+    "capacity_mah": 10000,
+    "max_watts": 45
+   }
+  },
+  {
+   "listing_id": "P38-M",
+   "product": "Hexon Powerbank B53",
+   "category": "powerbank",
+   "store": "MetroMart",
+   "list_price": 3249,
+   "in_stock": true,
+   "specs": {
+    "capacity_mah": 10000,
+    "max_watts": 45
+   }
+  },
+  {
+   "listing_id": "P39-B",
+   "product": "Aurix Powerbank C49",
+   "category": "powerbank",
+   "store": "BazaarNow",
+   "list_price": 1249,
+   "in_stock": true,
+   "specs": {
+    "capacity_mah": 10000,
+    "max_watts": 65
+   }
+  },
+  {
+   "listing_id": "P39-K",
+   "product": "Aurix Powerbank C49",
+   "category": "powerbank",
+   "store": "KartKing",
+   "list_price": 1289,
+   "in_stock": true,
+   "specs": {
+    "capacity_mah": 10000,
+    "max_watts": 65
+   }
+  },
+  {
+   "listing_id": "P39-V",
+   "product": "Aurix Powerbank C49",
+   "category": "powerbank",
+   "store": "VoltHub",
+   "list_price": 1089,
+   "in_stock": true,
+   "specs": {
+    "capacity_mah": 10000,
+    "max_watts": 65
+   }
+  },
+  {
+   "listing_id": "P39-M",
+   "product": "Aurix Powerbank C49",
+   "category": "powerbank",
+   "store": "MetroMart",
+   "list_price": 1259,
+   "in_stock": true,
+   "specs": {
+    "capacity_mah": 10000,
+    "max_watts": 65
+   }
+  },
+  {
+   "listing_id": "P40-B",
+   "product": "Bolto Powerbank B12",
+   "category": "powerbank",
+   "store": "BazaarNow",
+   "list_price": 3769,
+   "in_stock": true,
+   "specs": {
+    "capacity_mah": 10000,
+    "max_watts": 45
+   }
+  },
+  {
+   "listing_id": "P40-K",
+   "product": "Bolto Powerbank B12",
+   "category": "powerbank",
+   "store": "KartKing",
+   "list_price": 3929,
+   "in_stock": true,
+   "specs": {
+    "capacity_mah": 10000,
+    "max_watts": 45
+   }
+  },
+  {
+   "listing_id": "P40-V",
+   "product": "Bolto Powerbank B12",
+   "category": "powerbank",
+   "store": "VoltHub",
+   "list_price": 3579,
+   "in_stock": true,
+   "specs": {
+    "capacity_mah": 10000,
+    "max_watts": 45
+   }
+  },
+  {
+   "listing_id": "P40-M",
+   "product": "Bolto Powerbank B12",
+   "category": "powerbank",
+   "store": "MetroMart",
+   "list_price": 3699,
+   "in_stock": true,
+   "specs": {
+    "capacity_mah": 10000,
+    "max_watts": 45
+   }
+  },
+  {
+   "listing_id": "P41-B",
+   "product": "Aurix Keyboard B41",
+   "category": "keyboard",
+   "store": "BazaarNow",
+   "list_price": 1989,
+   "in_stock": true,
+   "specs": {
+    "wireless": true,
+    "mechanical": true,
+    "layout": "75"
+   }
+  },
+  {
+   "listing_id": "P41-K",
+   "product": "Aurix Keyboard B41",
+   "category": "keyboard",
+   "store": "KartKing",
+   "list_price": 1919,
+   "in_stock": true,
+   "specs": {
+    "wireless": true,
+    "mechanical": true,
+    "layout": "75"
+   }
+  },
+  {
+   "listing_id": "P41-V",
+   "product": "Aurix Keyboard B41",
+   "category": "keyboard",
+   "store": "VoltHub",
+   "list_price": 2179,
+   "in_stock": true,
+   "specs": {
+    "wireless": true,
+    "mechanical": true,
+    "layout": "75"
+   }
+  },
+  {
+   "listing_id": "P41-M",
+   "product": "Aurix Keyboard B41",
+   "category": "keyboard",
+   "store": "MetroMart",
+   "list_price": 2249,
+   "in_stock": true,
+   "specs": {
+    "wireless": true,
+    "mechanical": true,
+    "layout": "75"
+   }
+  },
+  {
+   "listing_id": "P42-B",
+   "product": "Bolto Keyboard X69",
+   "category": "keyboard",
+   "store": "BazaarNow",
+   "list_price": 5199,
+   "in_stock": false,
+   "specs": {
+    "wireless": false,
+    "mechanical": false,
+    "layout": "75"
+   }
+  },
+  {
+   "listing_id": "P42-K",
+   "product": "Bolto Keyboard X69",
+   "category": "keyboard",
+   "store": "KartKing",
+   "list_price": 5189,
+   "in_stock": true,
+   "specs": {
+    "wireless": false,
+    "mechanical": false,
+    "layout": "75"
+   }
+  },
+  {
+   "listing_id": "P42-V",
+   "product": "Bolto Keyboard X69",
+   "category": "keyboard",
+   "store": "VoltHub",
+   "list_price": 5359,
+   "in_stock": true,
+   "specs": {
+    "wireless": false,
+    "mechanical": false,
+    "layout": "75"
+   }
+  },
+  {
+   "listing_id": "P42-M",
+   "product": "Bolto Keyboard X69",
+   "category": "keyboard",
+   "store": "MetroMart",
+   "list_price": 5289,
+   "in_stock": true,
+   "specs": {
+    "wireless": false,
+    "mechanical": false,
+    "layout": "75"
+   }
+  },
+  {
+   "listing_id": "P43-B",
+   "product": "Cindr Keyboard A83",
+   "category": "keyboard",
+   "store": "BazaarNow",
+   "list_price": 3709,
+   "in_stock": true,
+   "specs": {
+    "wireless": false,
+    "mechanical": false,
+    "layout": "75"
+   }
+  },
+  {
+   "listing_id": "P43-K",
+   "product": "Cindr Keyboard A83",
+   "category": "keyboard",
+   "store": "KartKing",
+   "list_price": 3399,
+   "in_stock": true,
+   "specs": {
+    "wireless": false,
+    "mechanical": false,
+    "layout": "75"
+   }
+  },
+  {
+   "listing_id": "P43-V",
+   "product": "Cindr Keyboard A83",
+   "category": "keyboard",
+   "store": "VoltHub",
+   "list_price": 3529,
+   "in_stock": true,
+   "specs": {
+    "wireless": false,
+    "mechanical": false,
+    "layout": "75"
+   }
+  },
+  {
+   "listing_id": "P43-M",
+   "product": "Cindr Keyboard A83",
+   "category": "keyboard",
+   "store": "MetroMart",
+   "list_price": 3959,
+   "in_stock": true,
+   "specs": {
+    "wireless": false,
+    "mechanical": false,
+    "layout": "75"
+   }
+  },
+  {
+   "listing_id": "P44-B",
+   "product": "Dhvani Keyboard C77",
+   "category": "keyboard",
+   "store": "BazaarNow",
+   "list_price": 1599,
+   "in_stock": true,
+   "specs": {
+    "wireless": false,
+    "mechanical": false,
+    "layout": "tkl"
+   }
+  },
+  {
+   "listing_id": "P44-K",
+   "product": "Dhvani Keyboard C77",
+   "category": "keyboard",
+   "store": "KartKing",
+   "list_price": 1859,
+   "in_stock": true,
+   "specs": {
+    "wireless": false,
+    "mechanical": false,
+    "layout": "tkl"
+   }
+  },
+  {
+   "listing_id": "P44-V",
+   "product": "Dhvani Keyboard C77",
+   "category": "keyboard",
+   "store": "VoltHub",
+   "list_price": 1739,
+   "in_stock": true,
+   "specs": {
+    "wireless": false,
+    "mechanical": false,
+    "layout": "tkl"
+   }
+  },
+  {
+   "listing_id": "P44-M",
+   "product": "Dhvani Keyboard C77",
+   "category": "keyboard",
+   "store": "MetroMart",
+   "list_price": 1899,
+   "in_stock": true,
+   "specs": {
+    "wireless": false,
+    "mechanical": false,
+    "layout": "tkl"
+   }
+  },
+  {
+   "listing_id": "P45-B",
+   "product": "Evoq Keyboard A93",
+   "category": "keyboard",
+   "store": "BazaarNow",
+   "list_price": 1829,
+   "in_stock": true,
+   "specs": {
+    "wireless": false,
+    "mechanical": true,
+    "layout": "full"
+   }
+  },
+  {
+   "listing_id": "P45-K",
+   "product": "Evoq Keyboard A93",
+   "category": "keyboard",
+   "store": "KartKing",
+   "list_price": 1749,
+   "in_stock": true,
+   "specs": {
+    "wireless": false,
+    "mechanical": true,
+    "layout": "full"
+   }
+  },
+  {
+   "listing_id": "P45-V",
+   "product": "Evoq Keyboard A93",
+   "category": "keyboard",
+   "store": "VoltHub",
+   "list_price": 1799,
+   "in_stock": true,
+   "specs": {
+    "wireless": false,
+    "mechanical": true,
+    "layout": "full"
+   }
+  },
+  {
+   "listing_id": "P45-M",
+   "product": "Evoq Keyboard A93",
+   "category": "keyboard",
+   "store": "MetroMart",
+   "list_price": 1759,
+   "in_stock": true,
+   "specs": {
+    "wireless": false,
+    "mechanical": true,
+    "layout": "full"
+   }
+  },
+  {
+   "listing_id": "P46-B",
+   "product": "Fenwik Keyboard X13",
+   "category": "keyboard",
+   "store": "BazaarNow",
+   "list_price": 6729,
+   "in_stock": true,
+   "specs": {
+    "wireless": true,
+    "mechanical": false,
+    "layout": "tkl"
+   }
+  },
+  {
+   "listing_id": "P46-K",
+   "product": "Fenwik Keyboard X13",
+   "category": "keyboard",
+   "store": "KartKing",
+   "list_price": 6559,
+   "in_stock": true,
+   "specs": {
+    "wireless": true,
+    "mechanical": false,
+    "layout": "tkl"
+   }
+  },
+  {
+   "listing_id": "P46-V",
+   "product": "Fenwik Keyboard X13",
+   "category": "keyboard",
+   "store": "VoltHub",
+   "list_price": 6409,
+   "in_stock": false,
+   "specs": {
+    "wireless": true,
+    "mechanical": false,
+    "layout": "tkl"
+   }
+  },
+  {
+   "listing_id": "P46-M",
+   "product": "Fenwik Keyboard X13",
+   "category": "keyboard",
+   "store": "MetroMart",
+   "list_price": 6239,
+   "in_stock": true,
+   "specs": {
+    "wireless": true,
+    "mechanical": false,
+    "layout": "tkl"
+   }
+  },
+  {
+   "listing_id": "P47-B",
+   "product": "Gamak Keyboard Z67",
+   "category": "keyboard",
+   "store": "BazaarNow",
+   "list_price": 2309,
+   "in_stock": true,
+   "specs": {
+    "wireless": false,
+    "mechanical": true,
+    "layout": "tkl"
+   }
+  },
+  {
+   "listing_id": "P47-K",
+   "product": "Gamak Keyboard Z67",
+   "category": "keyboard",
+   "store": "KartKing",
+   "list_price": 2409,
+   "in_stock": true,
+   "specs": {
+    "wireless": false,
+    "mechanical": true,
+    "layout": "tkl"
+   }
+  },
+  {
+   "listing_id": "P47-V",
+   "product": "Gamak Keyboard Z67",
+   "category": "keyboard",
+   "store": "VoltHub",
+   "list_price": 2589,
+   "in_stock": true,
+   "specs": {
+    "wireless": false,
+    "mechanical": true,
+    "layout": "tkl"
+   }
+  },
+  {
+   "listing_id": "P47-M",
+   "product": "Gamak Keyboard Z67",
+   "category": "keyboard",
+   "store": "MetroMart",
+   "list_price": 2629,
+   "in_stock": true,
+   "specs": {
+    "wireless": false,
+    "mechanical": true,
+    "layout": "tkl"
+   }
+  },
+  {
+   "listing_id": "P48-B",
+   "product": "Hexon Keyboard X26",
+   "category": "keyboard",
+   "store": "BazaarNow",
+   "list_price": 1969,
+   "in_stock": true,
+   "specs": {
+    "wireless": false,
+    "mechanical": true,
+    "layout": "full"
+   }
+  },
+  {
+   "listing_id": "P48-K",
+   "product": "Hexon Keyboard X26",
+   "category": "keyboard",
+   "store": "KartKing",
+   "list_price": 2119,
+   "in_stock": true,
+   "specs": {
+    "wireless": false,
+    "mechanical": true,
+    "layout": "full"
+   }
+  },
+  {
+   "listing_id": "P48-V",
+   "product": "Hexon Keyboard X26",
+   "category": "keyboard",
+   "store": "VoltHub",
+   "list_price": 1909,
+   "in_stock": true,
+   "specs": {
+    "wireless": false,
+    "mechanical": true,
+    "layout": "full"
+   }
+  },
+  {
+   "listing_id": "P48-M",
+   "product": "Hexon Keyboard X26",
+   "category": "keyboard",
+   "store": "MetroMart",
+   "list_price": 1849,
+   "in_stock": true,
+   "specs": {
+    "wireless": false,
+    "mechanical": true,
+    "layout": "full"
+   }
+  },
+  {
+   "listing_id": "P49-B",
+   "product": "Aurix Keyboard C21",
+   "category": "keyboard",
+   "store": "BazaarNow",
+   "list_price": 3879,
+   "in_stock": true,
+   "specs": {
+    "wireless": true,
+    "mechanical": false,
+    "layout": "tkl"
+   }
+  },
+  {
+   "listing_id": "P49-K",
+   "product": "Aurix Keyboard C21",
+   "category": "keyboard",
+   "store": "KartKing",
+   "list_price": 3369,
+   "in_stock": true,
+   "specs": {
+    "wireless": true,
+    "mechanical": false,
+    "layout": "tkl"
+   }
+  },
+  {
+   "listing_id": "P49-V",
+   "product": "Aurix Keyboard C21",
+   "category": "keyboard",
+   "store": "VoltHub",
+   "list_price": 3639,
+   "in_stock": true,
+   "specs": {
+    "wireless": true,
+    "mechanical": false,
+    "layout": "tkl"
+   }
+  },
+  {
+   "listing_id": "P49-M",
+   "product": "Aurix Keyboard C21",
+   "category": "keyboard",
+   "store": "MetroMart",
+   "list_price": 3379,
+   "in_stock": true,
+   "specs": {
+    "wireless": true,
+    "mechanical": false,
+    "layout": "tkl"
+   }
+  },
+  {
+   "listing_id": "P50-B",
+   "product": "Bolto Keyboard B92",
+   "category": "keyboard",
+   "store": "BazaarNow",
+   "list_price": 3199,
+   "in_stock": true,
+   "specs": {
+    "wireless": true,
+    "mechanical": false,
+    "layout": "75"
+   }
+  },
+  {
+   "listing_id": "P50-K",
+   "product": "Bolto Keyboard B92",
+   "category": "keyboard",
+   "store": "KartKing",
+   "list_price": 3129,
+   "in_stock": false,
+   "specs": {
+    "wireless": true,
+    "mechanical": false,
+    "layout": "75"
+   }
+  },
+  {
+   "listing_id": "P50-V",
+   "product": "Bolto Keyboard B92",
+   "category": "keyboard",
+   "store": "VoltHub",
+   "list_price": 3229,
+   "in_stock": true,
+   "specs": {
+    "wireless": true,
+    "mechanical": false,
+    "layout": "75"
+   }
+  },
+  {
+   "listing_id": "P50-M",
+   "product": "Bolto Keyboard B92",
+   "category": "keyboard",
+   "store": "MetroMart",
+   "list_price": 3159,
+   "in_stock": true,
+   "specs": {
+    "wireless": true,
+    "mechanical": false,
+    "layout": "75"
+   }
+  }
+ ]
+}

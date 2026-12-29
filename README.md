@@ -2,7 +2,7 @@
 
 A shopping agent that finds the lowest final price after coupons, bank offers and shipping. Plain code rechecks every price before a shopper sees it.
 
-**Live demo:** _add link_
+**Live demo:** https://dealproof.streamlit.app/
 
 > Demo data: 200 listings with made-up brands, stores and offers. It does not use live shop prices.
 

@@ -15,7 +15,16 @@ Should an LLM do price maths itself, or should it call a tool? This project runs
 | `calculator` | Calls `quote_prices`, which works out the price in code |
 | `llm_math` | Reads the offers and does the maths itself |
 
-**Results:** _not run yet. Paste the table from `results/REPORT.md` here, then say in two sentences what you learned._
+**Results**
+
+| Variant | Success (95% CI) | Right pick | Stated price true | Total cost |
+|---|---|---|---|---|
+| `calculator` | 28/30 (79–98%) | 28/30 | 30/30 | $0.0324 |
+| `llm_math` | 7/30 (12–41%) | 20/30 | 10/30 | $0.0180 |
+
+One run per variant, 30 tasks each, using `gpt-6-luna`.
+
+Giving the agent a pricing tool raised its success from 7/30 to 28/30, so in this setup price maths belongs in code, not in the model. The tool didn't fix the agent's judgement: its two failures were choosing a more expensive listing despite having correct prices, and recommending an item ₹36 over budget.
 
 ## How it works
 
